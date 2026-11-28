@@ -27474,7 +27474,28 @@
       "transliteration": "Cho mình món ít cay được không ạ?",
       "category": "Restaurant",
       "generated_at": "2026-11-28T08:12:06.500508"
+    },
+    {
+      "english": "Let’s get started and keep moving.",
+      "vietnamese": "Bắt đầu thôi, rồi mình làm tiếp.",
+      "transliteration": "Bat dau thôi, rồi minh làm tiếp.",
+      "category": "Work",
+      "generated_at": "2026-11-28T17:01:03.713025"
+    },
+    {
+      "english": "I’ll handle the first pass, okay?",
+      "vietnamese": "Tôi làm bản nháp đầu tiên nhé.",
+      "transliteration": "Tôi làm bản nháp đầu tiên nhé.",
+      "category": "Work",
+      "generated_at": "2026-11-28T17:01:03.713042"
+    },
+    {
+      "english": "Let’s check what we have first.",
+      "vietnamese": "Mình xem trước những gì đang có.",
+      "transliteration": "Mình xem trước những gì đang có.",
+      "category": "Work",
+      "generated_at": "2026-11-28T17:01:03.713044"
     }
   ],
-  "last_updated": "2026-11-28T08:12:06.500511"
+  "last_updated": "2026-11-28T17:01:03.713046"
 }
