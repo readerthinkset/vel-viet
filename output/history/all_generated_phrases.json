@@ -27537,7 +27537,28 @@
       "transliteration": "Đi bộ một chút, đầu óc nhẹ ra.",
       "category": "Health",
       "generated_at": "2026-11-29T07:46:46.911198"
+    },
+    {
+      "english": "Say it, then relax your jaw.",
+      "vietnamese": "Nói đi, thả lỏng hàm nhé.",
+      "transliteration": "Noi di, tha long ham nhe",
+      "category": "Strength",
+      "generated_at": "2026-11-29T17:01:18.668215"
+    },
+    {
+      "english": "Slow down, make each syllable clear.",
+      "vietnamese": "Chậm lại, phát âm từng âm rõ hơn.",
+      "transliteration": "Cham lai, phat am tung am ro hon",
+      "category": "Strength",
+      "generated_at": "2026-11-29T17:01:18.668226"
+    },
+    {
+      "english": "Repeat it, and don’t rush.",
+      "vietnamese": "Lặp lại thôi, đừng vội nhé.",
+      "transliteration": "Lap lai thoi, dung voi nhe",
+      "category": "Strength",
+      "generated_at": "2026-11-29T17:01:18.668228"
     }
   ],
-  "last_updated": "2026-11-29T07:46:46.911200"
+  "last_updated": "2026-11-29T17:01:18.668229"
 }
