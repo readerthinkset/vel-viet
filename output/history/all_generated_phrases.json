@@ -27600,7 +27600,28 @@
       "transliteration": "Rẽ vào con đường này ra tới công viên",
       "category": "Directions",
       "generated_at": "2026-11-30T08:48:28.445172"
+    },
+    {
+      "english": "Say it right, without overthinking.",
+      "vietnamese": "Nói cho đúng, đừng căng nữa.",
+      "transliteration": "Noi cho dung, dung cang nua",
+      "category": "Purpose",
+      "generated_at": "2026-11-30T21:34:14.180795"
+    },
+    {
+      "english": "Ask one more question, confidently.",
+      "vietnamese": "Hỏi thêm một chút cho chắc nhé.",
+      "transliteration": "Hoi them mot chut cho chac nhe",
+      "category": "Purpose",
+      "generated_at": "2026-11-30T21:34:14.180812"
+    },
+    {
+      "english": "Casually chat, even if you’re nervous.",
+      "vietnamese": "Trò chuyện nhẹ nhàng, dù hơi ngại.",
+      "transliteration": "Tro chuyen nhe nhang, du hoi ngai",
+      "category": "Purpose",
+      "generated_at": "2026-11-30T21:34:14.180814"
     }
   ],
-  "last_updated": "2026-11-30T08:48:28.445174"
+  "last_updated": "2026-11-30T21:34:14.180816"
 }
