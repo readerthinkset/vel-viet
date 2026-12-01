@@ -27642,7 +27642,28 @@
       "transliteration": "Mẹ hỏi han, lúc nào cũng quan tâm.",
       "category": "Family Terms",
       "generated_at": "2026-12-01T07:07:52.851352"
+    },
+    {
+      "english": "Please call the police for me now.",
+      "vietnamese": "Làm ơn gọi công an giúp tôi ngay.",
+      "transliteration": "Lam ơn goi công an giup toi ngay.",
+      "category": "Emergency",
+      "generated_at": "2026-12-01T16:22:18.318905"
+    },
+    {
+      "english": "Call an ambulance, I’m really unwell.",
+      "vietnamese": "Gọi xe cấp cứu đi, tôi mệt lắm.",
+      "transliteration": "Goi xe cap cuu di, toi met lam.",
+      "category": "Emergency",
+      "generated_at": "2026-12-01T16:22:18.318921"
+    },
+    {
+      "english": "I think I’m having a heart problem.",
+      "vietnamese": "Tôi nghĩ mình bị vấn đề về tim.",
+      "transliteration": "Toi nghi minh bi van de ve tim.",
+      "category": "Emergency",
+      "generated_at": "2026-12-01T16:22:18.318923"
     }
   ],
-  "last_updated": "2026-12-01T07:07:52.851354"
+  "last_updated": "2026-12-01T16:22:18.318924"
 }
