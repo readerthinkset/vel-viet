@@ -27684,7 +27684,28 @@
       "transliteration": "Dù sao đi nữa, anh vẫn ở đây.",
       "category": "Relationships",
       "generated_at": "2026-12-02T05:57:31.555980"
+    },
+    {
+      "english": "Do you have it in red?",
+      "vietnamese": "Bạn có màu đỏ không?",
+      "transliteration": "Bạn có màu đỏ không?",
+      "category": "Shopping",
+      "generated_at": "2026-12-02T14:00:11.214317"
+    },
+    {
+      "english": "Can I check the material quickly?",
+      "vietnamese": "Cho mình xem chất liệu được không?",
+      "transliteration": "Cho mình xem chất liệu được không?",
+      "category": "Shopping",
+      "generated_at": "2026-12-02T14:00:11.214330"
+    },
+    {
+      "english": "Is this available in my size?",
+      "vietnamese": "Cái này có size của mình không?",
+      "transliteration": "Cái này có size của mình không?",
+      "category": "Shopping",
+      "generated_at": "2026-12-02T14:00:11.214332"
     }
   ],
-  "last_updated": "2026-12-02T05:57:31.555983"
+  "last_updated": "2026-12-02T14:00:11.214334"
 }
