@@ -27705,7 +27705,28 @@
       "transliteration": "Cái này có size của mình không?",
       "category": "Shopping",
       "generated_at": "2026-12-02T14:00:11.214332"
+    },
+    {
+      "english": "Keep going, even when it's slow.",
+      "vietnamese": "Cứ đi tiếp, dù chậm cũng được.",
+      "transliteration": "Cứ đi tiếp, dù chậm cũng được",
+      "category": "Perseverance",
+      "generated_at": "2026-12-02T21:48:48.332063"
+    },
+    {
+      "english": "Stumbles are normal, just carry on.",
+      "vietnamese": "Lỡ vấp thì bình thường, cứ làm tiếp.",
+      "transliteration": "Lỡ vấp thì bình thường, cứ làm tiếp",
+      "category": "Perseverance",
+      "generated_at": "2026-12-02T21:48:48.332077"
+    },
+    {
+      "english": "Practice a little, then rest, okay?",
+      "vietnamese": "Luyện chút thôi, rồi nghỉ chút nhé.",
+      "transliteration": "Luyện chút thôi, rồi nghỉ chút nhé",
+      "category": "Perseverance",
+      "generated_at": "2026-12-02T21:48:48.332079"
     }
   ],
-  "last_updated": "2026-12-02T14:00:11.214334"
+  "last_updated": "2026-12-02T21:48:48.332080"
 }
