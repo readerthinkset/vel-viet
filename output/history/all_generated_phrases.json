@@ -27747,7 +27747,28 @@
       "transliteration": "Cứ làm được thôi, hy vọng đứng cạnh.",
       "category": "Hope",
       "generated_at": "2026-12-03T10:25:13.806407"
+    },
+    {
+      "english": "Clear your mind for a moment.",
+      "vietnamese": "Xả đầu một chút thôi.",
+      "transliteration": "Xa dau mot chut thoi",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-03T19:14:31.468849"
+    },
+    {
+      "english": "Soften your face, relax a bit.",
+      "vietnamese": "Thả lỏng mặt, nhẹ thôi.",
+      "transliteration": "Tha long mat, nhe thoi",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-03T19:14:31.468863"
+    },
+    {
+      "english": "Take one slow breath and smile.",
+      "vietnamese": "Hít một hơi chậm, rồi mỉm cười.",
+      "transliteration": "Hit mot hoi cham, roi mim cuoi",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-03T19:14:31.468865"
     }
   ],
-  "last_updated": "2026-12-03T10:25:13.806409"
+  "last_updated": "2026-12-03T19:14:31.468867"
 }
