@@ -27789,7 +27789,28 @@
       "transliteration": "Chất vải mềm, lại nhẹ nữa.",
       "category": "Clothes",
       "generated_at": "2026-12-04T01:18:27.929289"
+    },
+    {
+      "english": "Morning dew sparkles on the grass.",
+      "vietnamese": "Sương mai lấp lánh trên bãi cỏ.",
+      "transliteration": "Suong mai lap lanh tren bai co",
+      "category": "Nature",
+      "generated_at": "2026-12-04T17:12:10.827107"
+    },
+    {
+      "english": "The stream murmurs, rocks stay cool.",
+      "vietnamese": "Suối khe khẽ reo, đá thì mát.",
+      "transliteration": "Suoi khe khe reo, da thi mat",
+      "category": "Nature",
+      "generated_at": "2026-12-04T17:12:10.827125"
+    },
+    {
+      "english": "Wind chimes in the bamboo poles.",
+      "vietnamese": "Gió thổi leng keng qua bụi tre.",
+      "transliteration": "Gio thoi leng keng qua bui tre",
+      "category": "Nature",
+      "generated_at": "2026-12-04T17:12:10.827126"
     }
   ],
-  "last_updated": "2026-12-04T01:18:27.929290"
+  "last_updated": "2026-12-04T17:12:10.827128"
 }
