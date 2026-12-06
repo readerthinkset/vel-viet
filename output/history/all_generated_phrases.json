@@ -27915,7 +27915,28 @@
       "transliteration": "Thở ra chậm, thấy nhẹ hơn.",
       "category": "Balance",
       "generated_at": "2026-12-06T07:55:34.134221"
+    },
+    {
+      "english": "Start with one easy phrase, then repeat.",
+      "vietnamese": "Bắt đầu với một câu dễ thôi, rồi lặp lại.",
+      "transliteration": "Bat dau voi mot cau de thoi, roi lap lai",
+      "category": "Growth",
+      "generated_at": "2026-12-06T17:18:54.941702"
+    },
+    {
+      "english": "Nói chậm lại một chút, cho kịp.",
+      "vietnamese": "Nói chậm lại một chút, cho kịp nhé.",
+      "transliteration": "Noi cham lai mot chut, cho kip nhe",
+      "category": "Growth",
+      "generated_at": "2026-12-06T17:18:54.941720"
+    },
+    {
+      "english": "Đừng ngại, sai rồi sửa luôn.",
+      "vietnamese": "Đừng ngại sai, rồi mình sửa luôn.",
+      "transliteration": "Dung ngai sai, roi minh sua luon",
+      "category": "Growth",
+      "generated_at": "2026-12-06T17:18:54.941721"
     }
   ],
-  "last_updated": "2026-12-06T07:55:34.134224"
+  "last_updated": "2026-12-06T17:18:54.941723"
 }
