@@ -27936,7 +27936,28 @@
       "transliteration": "Dung ngai sai, roi minh sua luon",
       "category": "Growth",
       "generated_at": "2026-12-06T17:18:54.941721"
+    },
+    {
+      "english": "Can you help me set up Wi‑Fi?",
+      "vietnamese": "Bạn giúp mình cài Wi‑Fi được không?",
+      "transliteration": "Bạn giúp mình cài Wi‑Fi được không?",
+      "category": "Technology",
+      "generated_at": "2026-12-06T22:51:35.926893"
+    },
+    {
+      "english": "I just updated the app, it feels faster.",
+      "vietnamese": "Mình vừa cập nhật app rồi, chạy mượt hơn.",
+      "transliteration": "Mình vừa cập nhật app rồi, chạy muột hơn.",
+      "category": "Technology",
+      "generated_at": "2026-12-06T22:51:35.926906"
+    },
+    {
+      "english": "My phone keeps restarting on its own.",
+      "vietnamese": "Điện thoại mình cứ tự khởi động lại.",
+      "transliteration": "Điện thoại mình cứ tự khởi động lại.",
+      "category": "Technology",
+      "generated_at": "2026-12-06T22:51:35.926908"
     }
   ],
-  "last_updated": "2026-12-06T17:18:54.941723"
+  "last_updated": "2026-12-06T22:51:35.926910"
 }
