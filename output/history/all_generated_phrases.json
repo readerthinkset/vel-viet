@@ -27978,7 +27978,28 @@
       "transliteration": "Chạm thôi cũng được, không sao đâu",
       "category": "Confidence",
       "generated_at": "2026-12-07T08:42:09.105759"
+    },
+    {
+      "english": "Give me a sec, I’ll be back.",
+      "vietnamese": "Cho mình một chút, mình quay lại.",
+      "transliteration": "Cho mình một chút, mình quay lại.",
+      "category": "Time",
+      "generated_at": "2026-12-07T22:11:35.008366"
+    },
+    {
+      "english": "Wait here, I’m getting it now.",
+      "vietnamese": "Đợi ở đây, mình đi lấy liền.",
+      "transliteration": "Đợi ở đây, mình đi lấy liền.",
+      "category": "Time",
+      "generated_at": "2026-12-07T22:11:35.008380"
+    },
+    {
+      "english": "Hang on, I need to finish first.",
+      "vietnamese": "Chờ chút, mình cần làm xong đã.",
+      "transliteration": "Chờ chút, mình cần làm xong đã.",
+      "category": "Time",
+      "generated_at": "2026-12-07T22:11:35.008382"
     }
   ],
-  "last_updated": "2026-12-07T08:42:09.105761"
+  "last_updated": "2026-12-07T22:11:35.008383"
 }
