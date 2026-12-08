@@ -28041,7 +28041,28 @@
       "transliteration": "Bạn cười lên là ngày vui hẳn.",
       "category": "Love",
       "generated_at": "2026-12-08T11:04:54.484458"
+    },
+    {
+      "english": "I’m hungry, what do you recommend?",
+      "vietnamese": "Mình đói rồi, bạn gợi ý gì ngon vậy?",
+      "transliteration": "Mình đói rồi, bạn gợi ý gì ngon vậy?",
+      "category": "Food",
+      "generated_at": "2026-12-08T20:38:43.349665"
+    },
+    {
+      "english": "Is it spicy, like medium?",
+      "vietnamese": "Nó cay cỡ vừa thôi đúng không?",
+      "transliteration": "Nó cay cỡ vừa thôi đúng không?",
+      "category": "Food",
+      "generated_at": "2026-12-08T20:38:43.349676"
+    },
+    {
+      "english": "Can I try it one bite?",
+      "vietnamese": "Cho mình thử một miếng được không?",
+      "transliteration": "Cho mình thử một miếng được không?",
+      "category": "Food",
+      "generated_at": "2026-12-08T20:38:43.349678"
     }
   ],
-  "last_updated": "2026-12-08T11:04:54.484460"
+  "last_updated": "2026-12-08T20:38:43.349680"
 }
