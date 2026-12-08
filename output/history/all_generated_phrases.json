@@ -27999,7 +27999,28 @@
       "transliteration": "Chờ chút, mình cần làm xong đã.",
       "category": "Time",
       "generated_at": "2026-12-07T22:11:35.008382"
+    },
+    {
+      "english": "A first try, rồi mình làm lại.",
+      "vietnamese": "Lần đầu, rồi mình làm lại.",
+      "transliteration": "Lần đầu, rồi mình làm lại.",
+      "category": "Numbers",
+      "generated_at": "2026-12-08T05:16:02.216585"
+    },
+    {
+      "english": "Two cups, please, cho tôi một thêm.",
+      "vietnamese": "Hai ly nữa, cho tôi thêm một ly.",
+      "transliteration": "Hai ly nữa, cho tôi thêm một ly.",
+      "category": "Numbers",
+      "generated_at": "2026-12-08T05:16:02.216599"
+    },
+    {
+      "english": "Three times is enough, nha.",
+      "vietnamese": "Ba lần là được rồi, nha.",
+      "transliteration": "Ba lần là được rồi, nha.",
+      "category": "Numbers",
+      "generated_at": "2026-12-08T05:16:02.216601"
     }
   ],
-  "last_updated": "2026-12-07T22:11:35.008383"
+  "last_updated": "2026-12-08T05:16:02.216602"
 }
