@@ -28062,7 +28062,28 @@
       "transliteration": "Cho mình thử một miếng được không?",
       "category": "Food",
       "generated_at": "2026-12-08T20:38:43.349678"
+    },
+    {
+      "english": "Where can I get a taxi?",
+      "vietnamese": "Ở đâu có taxi gần đây ạ?",
+      "transliteration": "O dau co taxi gan day a?",
+      "category": "Travel",
+      "generated_at": "2026-12-09T01:59:51.118062"
+    },
+    {
+      "english": "I’m trying to find this place.",
+      "vietnamese": "Mình đang tìm chỗ này nè.",
+      "transliteration": "Minh dang tim cho nay ne.",
+      "category": "Travel",
+      "generated_at": "2026-12-09T01:59:51.118075"
+    },
+    {
+      "english": "Is there a night market nearby?",
+      "vietnamese": "Gần đây có chợ đêm không ạ?",
+      "transliteration": "Gan day co cho dem khong a?",
+      "category": "Travel",
+      "generated_at": "2026-12-09T01:59:51.118077"
     }
   ],
-  "last_updated": "2026-12-08T20:38:43.349680"
+  "last_updated": "2026-12-09T01:59:51.118079"
 }
