@@ -28125,7 +28125,28 @@
       "transliteration": "Nhip nay on, deu deu ay.",
       "category": "Music",
       "generated_at": "2026-12-09T11:47:23.548265"
+    },
+    {
+      "english": "Can I help you, right now?",
+      "vietnamese": "Mình giúp bạn ngay được không?",
+      "transliteration": "Minh giup ban ngay duoc khong?",
+      "category": "Kindness",
+      "generated_at": "2026-12-09T23:33:52.126704"
+    },
+    {
+      "english": "Let me carry that for you.",
+      "vietnamese": "Để mình xách giúp bạn nhé.",
+      "transliteration": "De minh xach giup ban nhe.",
+      "category": "Kindness",
+      "generated_at": "2026-12-09T23:33:52.126719"
+    },
+    {
+      "english": "You did your best, honestly.",
+      "vietnamese": "Bạn làm tốt hết sức rồi.",
+      "transliteration": "Ban lam tot het suc roi.",
+      "category": "Kindness",
+      "generated_at": "2026-12-09T23:33:52.126721"
     }
   ],
-  "last_updated": "2026-12-09T11:47:23.548266"
+  "last_updated": "2026-12-09T23:33:52.126723"
 }
