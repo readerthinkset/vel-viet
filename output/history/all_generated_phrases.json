@@ -28083,7 +28083,28 @@
       "transliteration": "Gan day co cho dem khong a?",
       "category": "Travel",
       "generated_at": "2026-12-09T01:59:51.118077"
+    },
+    {
+      "english": "Clouds roll in, and it cools.",
+      "vietnamese": "Mây kéo đến, trời mát hẳn.",
+      "transliteration": "Mây kéo đến, trời mát hẳn.",
+      "category": "Weather",
+      "generated_at": "2026-12-09T06:09:25.033335"
+    },
+    {
+      "english": "The sun is out, feels warmer.",
+      "vietnamese": "Trời nắng rồi, ấm lên nhiều.",
+      "transliteration": "Trời nắng rồi, ấm lên nhiều.",
+      "category": "Weather",
+      "generated_at": "2026-12-09T06:09:25.033349"
+    },
+    {
+      "english": "Rain starts again, right on cue.",
+      "vietnamese": "Trời lại mưa, đúng lúc luôn.",
+      "transliteration": "Trời lại mưa, đúng lúc luôn.",
+      "category": "Weather",
+      "generated_at": "2026-12-09T06:09:25.033350"
     }
   ],
-  "last_updated": "2026-12-09T01:59:51.118079"
+  "last_updated": "2026-12-09T06:09:25.033352"
 }
