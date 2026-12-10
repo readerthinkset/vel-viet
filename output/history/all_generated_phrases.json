@@ -28167,7 +28167,28 @@
       "transliteration": "Minh uống một ly nước ngay trước.",
       "category": "Daily Routine",
       "generated_at": "2026-12-10T06:21:16.487859"
+    },
+    {
+      "english": "Hi, welcome! Ready to practice Vietnamese?",
+      "vietnamese": "Chào bạn, vào đây nhé. Sẵn sàng học tiếng Việt không?",
+      "transliteration": "Chào bạn, vào đây nhé. Sẵn sàng học tiếng Việt không?",
+      "category": "Greetings",
+      "generated_at": "2026-12-10T14:41:26.001664"
+    },
+    {
+      "english": "Good morning! Let’s get started, nhé.",
+      "vietnamese": "Chào buổi sáng nhé! Bắt đầu thôi.",
+      "transliteration": "Chào buổi sáng nhé! Bắt đầu thôi.",
+      "category": "Greetings",
+      "generated_at": "2026-12-10T14:41:26.001677"
+    },
+    {
+      "english": "Hey, glad you’re here. Let’s talk.",
+      "vietnamese": "Này, vui vì bạn tới. Nói chuyện thôi.",
+      "transliteration": "Này, vui vì bạn tới. Nói chuyện thôi.",
+      "category": "Greetings",
+      "generated_at": "2026-12-10T14:41:26.001679"
     }
   ],
-  "last_updated": "2026-12-10T06:21:16.487861"
+  "last_updated": "2026-12-10T14:41:26.001681"
 }
