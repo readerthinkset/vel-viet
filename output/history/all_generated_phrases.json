@@ -28188,7 +28188,28 @@
       "transliteration": "Này, vui vì bạn tới. Nói chuyện thôi.",
       "category": "Greetings",
       "generated_at": "2026-12-10T14:41:26.001679"
+    },
+    {
+      "english": "Awesome, keep going, you’re getting there.",
+      "vietnamese": "Tuyệt lắm, cố lên, gần rồi đó.",
+      "transliteration": "Tuỵet lắm, cố lên, gần rồi đó.",
+      "category": "Success",
+      "generated_at": "2026-12-11T01:43:30.244017"
+    },
+    {
+      "english": "Good job, that’s the right vibe.",
+      "vietnamese": "Làm tốt lắm, đúng cái cảm giác rồi.",
+      "transliteration": "Làm tốt lắm, đúng cái cảm giác rồi.",
+      "category": "Success",
+      "generated_at": "2026-12-11T01:43:30.244036"
+    },
+    {
+      "english": "Nice, don’t worry, you’re improving.",
+      "vietnamese": "Hay đó, đừng lo, bạn đang tiến bộ mà.",
+      "transliteration": "Hay đó, đừng lo, bạn đang tiến bộ mà.",
+      "category": "Success",
+      "generated_at": "2026-12-11T01:43:30.244038"
     }
   ],
-  "last_updated": "2026-12-10T14:41:26.001681"
+  "last_updated": "2026-12-11T01:43:30.244040"
 }
