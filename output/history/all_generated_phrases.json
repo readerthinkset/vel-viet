@@ -28230,7 +28230,28 @@
       "transliteration": "Hồng nhạt, ngọt ngào mà không bị sến.",
       "category": "Colors",
       "generated_at": "2026-12-11T08:09:40.464193"
+    },
+    {
+      "english": "Older sister always tells me stories at night.",
+      "vietnamese": "Chị cả kể chuyện cho tôi trước ngủ.",
+      "transliteration": "Shi cả kể chuyện cho tôi trước ngủ.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-11T15:30:42.008425"
+    },
+    {
+      "english": "Younger sister hugs me when I’m upset.",
+      "vietnamese": "Em út ôm tôi khi tôi buồn.",
+      "transliteration": "Em út ôm tôi khi tôi buồn.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-11T15:30:42.008440"
+    },
+    {
+      "english": "Grandpa helps me fix things around home.",
+      "vietnamese": "Ông nội chỉ tôi sửa đồ trong nhà.",
+      "transliteration": "Ông nội chỉ tôi sửa đồ trong nhà.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-11T15:30:42.008443"
     }
   ],
-  "last_updated": "2026-12-11T08:09:40.464195"
+  "last_updated": "2026-12-11T15:30:42.008445"
 }
