@@ -28314,7 +28314,28 @@
       "transliteration": "Kể anh nghe hết nha, không sao đâu.",
       "category": "Relationships",
       "generated_at": "2026-12-12T14:57:58.635335"
+    },
+    {
+      "english": "How’s it going, today?",
+      "vietnamese": "Hôm nay bạn thế nào rồi?",
+      "transliteration": "Hôm nay bạn thế nào rồi?",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-13T00:19:04.237038"
+    },
+    {
+      "english": "I’m doing fine, thanks.",
+      "vietnamese": "Mình ổn rồi, cảm ơn.",
+      "transliteration": "Mình ổn rồi, cảm ơn.",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-13T00:19:04.237051"
+    },
+    {
+      "english": "What are you up to?",
+      "vietnamese": "Dạo này bạn làm gì vậy?",
+      "transliteration": "Dạo này bạn làm gì vậy?",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-13T00:19:04.237052"
     }
   ],
-  "last_updated": "2026-12-12T14:57:58.635337"
+  "last_updated": "2026-12-13T00:19:04.237054"
 }
