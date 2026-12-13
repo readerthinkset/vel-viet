@@ -28335,7 +28335,28 @@
       "transliteration": "Dạo này bạn làm gì vậy?",
       "category": "Common Expressions",
       "generated_at": "2026-12-13T00:19:04.237052"
+    },
+    {
+      "english": "Cảm ơn bạn nhé, mình rất biết ơn.",
+      "vietnamese": "Cảm ơn bạn nhé, mình rất biết ơn.",
+      "transliteration": "Cam on ban nhe, minh rat biet on.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-13T06:33:09.142301"
+    },
+    {
+      "english": "Bạn làm mình thấy nhẹ lòng lắm.",
+      "vietnamese": "Bạn làm mình thấy nhẹ lòng lắm.",
+      "transliteration": "Ban lam minh thay nhe long lam.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-13T06:33:09.142316"
+    },
+    {
+      "english": "Mình cảm ơn vì đã giúp mình.",
+      "vietnamese": "Mình cảm ơn vì đã giúp mình.",
+      "transliteration": "Minh cam on vi da giup minh.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-13T06:33:09.142317"
     }
   ],
-  "last_updated": "2026-12-13T00:19:04.237054"
+  "last_updated": "2026-12-13T06:33:09.142319"
 }
