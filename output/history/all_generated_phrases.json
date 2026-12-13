@@ -28356,7 +28356,28 @@
       "transliteration": "Minh cam on vi da giup minh.",
       "category": "Gratitude",
       "generated_at": "2026-12-13T06:33:09.142317"
+    },
+    {
+      "english": "Hope is here, right now, with you.",
+      "vietnamese": "Hy vọng đang ở đây, ngay bây giờ.",
+      "transliteration": "Hy vọng đang ở đây, ngay bây giờ",
+      "category": "Hope",
+      "generated_at": "2026-12-13T13:41:27.047889"
+    },
+    {
+      "english": "Take it one day at a time.",
+      "vietnamese": "Cứ lo cho một ngày thôi.",
+      "transliteration": "Cứ lo cho một ngày thôi",
+      "category": "Hope",
+      "generated_at": "2026-12-13T13:41:27.047900"
+    },
+    {
+      "english": "You’ll get through this, keep hoping.",
+      "vietnamese": "Bạn sẽ vượt qua, cứ hy vọng.",
+      "transliteration": "Bạn sẽ vượt qua, cứ hy vọng",
+      "category": "Hope",
+      "generated_at": "2026-12-13T13:41:27.047902"
     }
   ],
-  "last_updated": "2026-12-13T06:33:09.142319"
+  "last_updated": "2026-12-13T13:41:27.047904"
 }
