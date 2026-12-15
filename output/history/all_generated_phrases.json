@@ -28440,7 +28440,28 @@
       "transliteration": "Mai mình nhắc lại cho bên kia nhé.",
       "category": "Work",
       "generated_at": "2026-12-14T14:38:36.711317"
+    },
+    {
+      "english": "Go this way, then keep walking.",
+      "vietnamese": "Đi hướng này nhé, rồi cứ đi tiếp.",
+      "transliteration": "Đi hướng này nha, rồi cứ đi tiếp.",
+      "category": "Directions",
+      "generated_at": "2026-12-15T05:24:32.771102"
+    },
+    {
+      "english": "Take the first turn to your left.",
+      "vietnamese": "Rẽ trái ngay chỗ đầu tiên đi.",
+      "transliteration": "Rẽ trái ngay chỗ đầu tiên đi.",
+      "category": "Directions",
+      "generated_at": "2026-12-15T05:24:32.771115"
+    },
+    {
+      "english": "Turn right at the corner store.",
+      "vietnamese": "Rẽ phải chỗ tiệm tạp hóa góc đường.",
+      "transliteration": "Rẽ phải chỗ tiệm tạp hóa góc đường.",
+      "category": "Directions",
+      "generated_at": "2026-12-15T05:24:32.771117"
     }
   ],
-  "last_updated": "2026-12-14T14:38:36.711319"
+  "last_updated": "2026-12-15T05:24:32.771119"
 }
