@@ -28587,7 +28587,28 @@
       "transliteration": "Toi nghi nguoi do dang bat tinh.",
       "category": "Emergency",
       "generated_at": "2026-12-17T06:16:31.213026"
+    },
+    {
+      "english": "Start with one word, say it right.",
+      "vietnamese": "Bắt đầu với một từ, nói cho đúng.",
+      "transliteration": "Bat dau voi mot tu, noi cho dung.",
+      "category": "Growth",
+      "generated_at": "2026-12-17T15:14:54.762909"
+    },
+    {
+      "english": "Say it once more, slower this time.",
+      "vietnamese": "Nói lại một lần nữa, chậm thôi.",
+      "transliteration": "Noi lai mot lan nua, cham thoi.",
+      "category": "Growth",
+      "generated_at": "2026-12-17T15:14:54.762924"
+    },
+    {
+      "english": "Focus on the dấu thanh, not speed.",
+      "vietnamese": "Nhớ dấu thanh trước, đừng vội nhanh.",
+      "transliteration": "Nho dau thanh truoc, dung voi nhanh.",
+      "category": "Growth",
+      "generated_at": "2026-12-17T15:14:54.762926"
     }
   ],
-  "last_updated": "2026-12-17T06:16:31.213028"
+  "last_updated": "2026-12-17T15:14:54.762928"
 }
