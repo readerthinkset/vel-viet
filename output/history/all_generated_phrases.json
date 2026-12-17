@@ -28566,7 +28566,28 @@
       "transliteration": "Giờ chỉ cần từng bước một thôi.",
       "category": "Inner Peace",
       "generated_at": "2026-12-16T23:10:33.568145"
+    },
+    {
+      "english": "Help, I’m having trouble breathing.",
+      "vietnamese": "Cứu tôi, tôi đang khó thở.",
+      "transliteration": "Cuu toi, toi dang kho tho.",
+      "category": "Emergency",
+      "generated_at": "2026-12-17T06:16:31.213008"
+    },
+    {
+      "english": "Please help, call a doctor now.",
+      "vietnamese": "Làm ơn gọi bác sĩ giúp tôi ngay.",
+      "transliteration": "Lam on goi bac si giup toi ngay.",
+      "category": "Emergency",
+      "generated_at": "2026-12-17T06:16:31.213025"
+    },
+    {
+      "english": "I think someone is unconscious.",
+      "vietnamese": "Tôi nghĩ người đó đang bất tỉnh.",
+      "transliteration": "Toi nghi nguoi do dang bat tinh.",
+      "category": "Emergency",
+      "generated_at": "2026-12-17T06:16:31.213026"
     }
   ],
-  "last_updated": "2026-12-16T23:10:33.568147"
+  "last_updated": "2026-12-17T06:16:31.213028"
 }
