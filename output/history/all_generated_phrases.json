@@ -28713,7 +28713,28 @@
       "transliteration": "Mong bạn luốn bình an cả năm.",
       "category": "Holidays",
       "generated_at": "2026-12-19T05:31:57.336418"
+    },
+    {
+      "english": "Give me a moment, I’m checking.",
+      "vietnamese": "Cho tôi một chút, tôi xem nhé.",
+      "transliteration": "Cho tôi một chút, tôi xem nhé.",
+      "category": "Time",
+      "generated_at": "2026-12-19T14:24:34.346382"
+    },
+    {
+      "english": "We’re early, no need to rush.",
+      "vietnamese": "Mình tới sớm rồi, đừng vội.",
+      "transliteration": "Mình tới sớm rồi, đừng vội.",
+      "category": "Time",
+      "generated_at": "2026-12-19T14:24:34.346396"
+    },
+    {
+      "english": "Wait a bit, it’ll be ready.",
+      "vietnamese": "Chờ chút nữa, lát có liền.",
+      "transliteration": "Chờ chút nữa, lát có liền.",
+      "category": "Time",
+      "generated_at": "2026-12-19T14:24:34.346398"
     }
   ],
-  "last_updated": "2026-12-19T05:31:57.336421"
+  "last_updated": "2026-12-19T14:24:34.346400"
 }
