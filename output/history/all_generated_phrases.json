@@ -28734,7 +28734,28 @@
       "transliteration": "Chờ chút nữa, lát có liền.",
       "category": "Time",
       "generated_at": "2026-12-19T14:24:34.346398"
+    },
+    {
+      "english": "Where can I find a hoodie?",
+      "vietnamese": "Bạn tìm giúp mình áo hoodie được không?",
+      "transliteration": "Bạn tìm giúp mình áo hoodie được không?",
+      "category": "Clothes",
+      "generated_at": "2026-12-19T19:55:23.355162"
+    },
+    {
+      "english": "This T-shirt feels so comfy.",
+      "vietnamese": "Áo thun này mặc sướng ghê.",
+      "transliteration": "Áo thun này mặc sướng ghê.",
+      "category": "Clothes",
+      "generated_at": "2026-12-19T19:55:23.355180"
+    },
+    {
+      "english": "Do you have this in black?",
+      "vietnamese": "Có loại màu đen giống vậy không?",
+      "transliteration": "Có loại màu đen giống vậy không?",
+      "category": "Clothes",
+      "generated_at": "2026-12-19T19:55:23.355182"
     }
   ],
-  "last_updated": "2026-12-19T14:24:34.346400"
+  "last_updated": "2026-12-19T19:55:23.355185"
 }
