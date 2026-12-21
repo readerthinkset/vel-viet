@@ -28860,7 +28860,28 @@
       "transliteration": "Mây nặng lắm, chắc sắp mưa.",
       "category": "Weather",
       "generated_at": "2026-12-21T18:00:45.239375"
+    },
+    {
+      "english": "The river bends, quietly continues on.",
+      "vietnamese": "Con sông uốn cong, rồi cứ chảy tiếp.",
+      "transliteration": "Con song uon cong, roi cu chay tiep.",
+      "category": "Nature",
+      "generated_at": "2026-12-21T23:09:50.325718"
+    },
+    {
+      "english": "Leaves fall, and the air chills.",
+      "vietnamese": "Lá rụng xuống, gió cũng se lạnh.",
+      "transliteration": "La rung xuong, gio cung se lanh.",
+      "category": "Nature",
+      "generated_at": "2026-12-21T23:09:50.325734"
+    },
+    {
+      "english": "The sky clears, and light returns.",
+      "vietnamese": "Trời quang dần, nắng cũng trở lại.",
+      "transliteration": "Troi quang dan, nang cung tro lai.",
+      "category": "Nature",
+      "generated_at": "2026-12-21T23:09:50.325736"
     }
   ],
-  "last_updated": "2026-12-21T18:00:45.239377"
+  "last_updated": "2026-12-21T23:09:50.325738"
 }
