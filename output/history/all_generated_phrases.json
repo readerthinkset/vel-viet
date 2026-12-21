@@ -28839,7 +28839,28 @@
       "transliteration": "Nhac lai cau nay theo minh nha",
       "category": "Education",
       "generated_at": "2026-12-21T05:58:59.373422"
+    },
+    {
+      "english": "The rain is coming, get ready.",
+      "vietnamese": "Trời bắt đầu mưa rồi, chuẩn bị đi.",
+      "transliteration": "Chơi bắt đầu mưa rồi, chuẩn bị đi.",
+      "category": "Weather",
+      "generated_at": "2026-12-21T18:00:45.239360"
+    },
+    {
+      "english": "It’s cold today, dress warmer.",
+      "vietnamese": "Hôm nay lạnh lắm, mặc ấm thôi.",
+      "transliteration": "Hôm nay lạnh lắm, mặc ấm thôi.",
+      "category": "Weather",
+      "generated_at": "2026-12-21T18:00:45.239373"
+    },
+    {
+      "english": "The clouds look heavy, I think.",
+      "vietnamese": "Mây nặng lắm, chắc sắp mưa.",
+      "transliteration": "Mây nặng lắm, chắc sắp mưa.",
+      "category": "Weather",
+      "generated_at": "2026-12-21T18:00:45.239375"
     }
   ],
-  "last_updated": "2026-12-21T05:58:59.373425"
+  "last_updated": "2026-12-21T18:00:45.239377"
 }
