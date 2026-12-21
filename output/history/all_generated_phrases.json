@@ -28818,7 +28818,28 @@
       "transliteration": "Xanh bot bien, nhe nhang va thoai mai.",
       "category": "Colors",
       "generated_at": "2026-12-20T20:12:53.600102"
+    },
+    {
+      "english": "Let’s learn some everyday Vietnamese.",
+      "vietnamese": "Học vài câu tiếng Việt hằng ngày nhé.",
+      "transliteration": "Hoc vai cau tieng Viet hang ngay nhe",
+      "category": "Education",
+      "generated_at": "2026-12-21T05:58:59.373408"
+    },
+    {
+      "english": "Start with an easy question.",
+      "vietnamese": "Bắt đầu với một câu hỏi dễ thôi.",
+      "transliteration": "Bat dau voi mot cau hoi de thoi",
+      "category": "Education",
+      "generated_at": "2026-12-21T05:58:59.373420"
+    },
+    {
+      "english": "Repeat this after me, please.",
+      "vietnamese": "Nhắc lại câu này theo mình nha.",
+      "transliteration": "Nhac lai cau nay theo minh nha",
+      "category": "Education",
+      "generated_at": "2026-12-21T05:58:59.373422"
     }
   ],
-  "last_updated": "2026-12-20T20:12:53.600103"
+  "last_updated": "2026-12-21T05:58:59.373425"
 }
