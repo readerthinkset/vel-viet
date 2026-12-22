@@ -28923,7 +28923,28 @@
       "transliteration": "Nhìn hóa đơn kỹ, đừng bất ngờ.",
       "category": "Finance",
       "generated_at": "2026-12-22T15:59:47.162516"
+    },
+    {
+      "english": "Hi, I’d like to order now, please.",
+      "vietnamese": "Chào anh",
+      "transliteration": "Chào anh/chị, cho em gọi món luôn nhé.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-22T21:36:58.405844"
+    },
+    {
+      "english": "Can I get the same dish, again?",
+      "vietnamese": "Cho mình đúng món đó, được không?",
+      "transliteration": "Cho mình đúng món đó, được không?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-22T21:36:58.405857"
+    },
+    {
+      "english": "How long until our food is ready?",
+      "vietnamese": "Bao lâu thì món ra vậy?",
+      "transliteration": "Bao lâu thì món ra vậy?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-22T21:36:58.405858"
     }
   ],
-  "last_updated": "2026-12-22T15:59:47.162518"
+  "last_updated": "2026-12-22T21:36:58.405859"
 }
