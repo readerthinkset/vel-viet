@@ -28944,7 +28944,28 @@
       "transliteration": "Bao lâu thì món ra vậy?",
       "category": "Restaurant",
       "generated_at": "2026-12-22T21:36:58.405858"
+    },
+    {
+      "english": "Hope, rồi mọi chuyện sẽ ổn.",
+      "vietnamese": "Hi vọng thôi, rồi mọi chuyện cũng ổn.",
+      "transliteration": "Hi-vọng thôi, rồi mọi-chuyện cũng ổn",
+      "category": "Hope",
+      "generated_at": "2026-12-23T06:21:36.063395"
+    },
+    {
+      "english": "Bình tĩnh nhé, hy vọng vẫn còn.",
+      "vietnamese": "Bình tĩnh nha, hy vọng vẫn còn.",
+      "transliteration": "Bình-tĩnh nha, hi-vọng vẫn còn",
+      "category": "Hope",
+      "generated_at": "2026-12-23T06:21:36.063408"
+    },
+    {
+      "english": "Dừng lại một chút, rồi cố tiếp.",
+      "vietnamese": "Dừng lại chút xíu, rồi cố tiếp.",
+      "transliteration": "Dừng lại chút-xíu, rồi cố tiếp",
+      "category": "Hope",
+      "generated_at": "2026-12-23T06:21:36.063410"
     }
   ],
-  "last_updated": "2026-12-22T21:36:58.405859"
+  "last_updated": "2026-12-23T06:21:36.063412"
 }
