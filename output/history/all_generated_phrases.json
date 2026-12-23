@@ -28965,7 +28965,28 @@
       "transliteration": "Dừng lại chút-xíu, rồi cố tiếp",
       "category": "Hope",
       "generated_at": "2026-12-23T06:21:36.063410"
+    },
+    {
+      "english": "Can I pay by card here?",
+      "vietnamese": "Mình trả bằng thẻ được không ạ?",
+      "transliteration": "Minh tra bang the duoc khong a?",
+      "category": "Travel",
+      "generated_at": "2026-12-23T15:53:47.732572"
+    },
+    {
+      "english": "How late is the restaurant open?",
+      "vietnamese": "Quán mở cửa tới mấy giờ vậy?",
+      "transliteration": "Quan mo cua toi may gio vay?",
+      "category": "Travel",
+      "generated_at": "2026-12-23T15:53:47.732587"
+    },
+    {
+      "english": "Is there a place to sit inside?",
+      "vietnamese": "Trong nhà có chỗ ngồi không?",
+      "transliteration": "Trong nha co cho ngoi khong?",
+      "category": "Travel",
+      "generated_at": "2026-12-23T15:53:47.732588"
     }
   ],
-  "last_updated": "2026-12-23T06:21:36.063412"
+  "last_updated": "2026-12-23T15:53:47.732589"
 }
