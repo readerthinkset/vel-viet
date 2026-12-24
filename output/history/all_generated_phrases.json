@@ -29049,7 +29049,28 @@
       "transliteration": "Hỏi lại nếu chưa nghe rõ.",
       "category": "Purpose",
       "generated_at": "2026-12-24T15:47:50.523695"
+    },
+    {
+      "english": "Breathe in, rồi thả lỏng vai.",
+      "vietnamese": "Hít vào, rồi thả lỏng vai.",
+      "transliteration": "Hit vao, roi tha long vai.",
+      "category": "Balance",
+      "generated_at": "2026-12-24T21:23:06.547279"
+    },
+    {
+      "english": "Lo lắng ít thôi, cố gắng vừa đủ.",
+      "vietnamese": "Lo lắng ít thôi, cố gắng vừa đủ.",
+      "transliteration": "Lo lang it thoi, co gang vua du.",
+      "category": "Balance",
+      "generated_at": "2026-12-24T21:23:06.547297"
+    },
+    {
+      "english": "Cho mình nghỉ chút, đừng gồng nữa.",
+      "vietnamese": "Cho mình nghỉ chút, đừng gồng nữa.",
+      "transliteration": "Cho minh nghi chut, dung gong nua.",
+      "category": "Balance",
+      "generated_at": "2026-12-24T21:23:06.547299"
     }
   ],
-  "last_updated": "2026-12-24T15:47:50.523697"
+  "last_updated": "2026-12-24T21:23:06.547301"
 }
