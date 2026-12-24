@@ -29007,7 +29007,28 @@
       "transliteration": "Lưng cô ấy thả lỏng khi ngồi xuống.",
       "category": "Body Parts",
       "generated_at": "2026-12-23T21:26:13.950661"
+    },
+    {
+      "english": "Nice try, you’re getting closer now.",
+      "vietnamese": "Thử lại đi, em tiến gần hơn rồi đó.",
+      "transliteration": "Thử lại đi, em tiến gần hơn rồi đó.",
+      "category": "Success",
+      "generated_at": "2026-12-24T06:30:43.691546"
+    },
+    {
+      "english": "Good job, that sounds really right.",
+      "vietnamese": "Làm tốt lắm, nghe đúng ghê.",
+      "transliteration": "Làm tốt lắm, nghe đúng ghê.",
+      "category": "Success",
+      "generated_at": "2026-12-24T06:30:43.691564"
+    },
+    {
+      "english": "Keep going, you're improving quickly.",
+      "vietnamese": "Cố lên, em tiến bộ nhanh lắm đó.",
+      "transliteration": "Cố lên, em tiến bộ nhanh lắm đó.",
+      "category": "Success",
+      "generated_at": "2026-12-24T06:30:43.691567"
     }
   ],
-  "last_updated": "2026-12-23T21:26:13.950663"
+  "last_updated": "2026-12-24T06:30:43.691569"
 }
