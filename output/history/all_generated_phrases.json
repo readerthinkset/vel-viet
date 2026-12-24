@@ -29028,7 +29028,28 @@
       "transliteration": "Cố lên, em tiến bộ nhanh lắm đó.",
       "category": "Success",
       "generated_at": "2026-12-24T06:30:43.691567"
+    },
+    {
+      "english": "Start small, học câu đơn thôi.",
+      "vietnamese": "Bắt đầu nhỏ, học câu đơn thôi.",
+      "transliteration": "Bắt đầu nhỏ, học câu đơn thôi.",
+      "category": "Purpose",
+      "generated_at": "2026-12-24T15:47:50.523682"
+    },
+    {
+      "english": "Use đúng từ, rồi sẽ ổn.",
+      "vietnamese": "Dùng đúng từ rồi cũng ổn.",
+      "transliteration": "Dùng đúng từ rồi cũng ổn.",
+      "category": "Purpose",
+      "generated_at": "2026-12-24T15:47:50.523693"
+    },
+    {
+      "english": "Ask again, nếu chưa nghe rõ.",
+      "vietnamese": "Hỏi lại nếu chưa nghe rõ.",
+      "transliteration": "Hỏi lại nếu chưa nghe rõ.",
+      "category": "Purpose",
+      "generated_at": "2026-12-24T15:47:50.523695"
     }
   ],
-  "last_updated": "2026-12-24T06:30:43.691569"
+  "last_updated": "2026-12-24T15:47:50.523697"
 }
