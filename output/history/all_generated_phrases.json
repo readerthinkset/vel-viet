@@ -29112,7 +29112,28 @@
       "transliteration": "Mình tự hào vì đã cố gắng.",
       "category": "Happiness",
       "generated_at": "2026-12-25T15:51:57.475524"
+    },
+    {
+      "english": "Take your time, everything will work out.",
+      "vietnamese": "Từ từ thôi, mọi thứ sẽ ổn mà.",
+      "transliteration": "Từ từ thôi, mọi thứ sẽ ổn mà.",
+      "category": "Patience",
+      "generated_at": "2026-12-25T21:25:30.605277"
+    },
+    {
+      "english": "Wait a bit, don’t force it now.",
+      "vietnamese": "Đợi thêm chút nữa, đừng ép vội.",
+      "transliteration": "Đợi thêm chút nữa, đừng ép vội.",
+      "category": "Patience",
+      "generated_at": "2026-12-25T21:25:30.605291"
+    },
+    {
+      "english": "Good things take time, trust it.",
+      "vietnamese": "Việc gì cũng cần thời gian, tin đi.",
+      "transliteration": "Việc gì cũng cần thời gian, tin đi.",
+      "category": "Patience",
+      "generated_at": "2026-12-25T21:25:30.605292"
     }
   ],
-  "last_updated": "2026-12-25T15:51:57.475525"
+  "last_updated": "2026-12-25T21:25:30.605294"
 }
