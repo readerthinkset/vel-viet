@@ -29154,7 +29154,28 @@
       "transliteration": "Uống chậm thôi, thư giãn nhé.",
       "category": "Health",
       "generated_at": "2026-12-26T06:21:38.739840"
+    },
+    {
+      "english": "Thank you, you really helped me.",
+      "vietnamese": "Cảm ơn bạn nhiều, bạn giúp mình thật sự.",
+      "transliteration": "Cam on ban nhieu, ban giup minh that su.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-26T15:01:10.135482"
+    },
+    {
+      "english": "I’m grateful for your support, truly.",
+      "vietnamese": "Mình biết ơn sự ủng hộ của bạn.",
+      "transliteration": "Mình biet on su ung ho cua ban.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-26T15:01:10.135493"
+    },
+    {
+      "english": "Thank you for making things easier.",
+      "vietnamese": "Cảm ơn bạn, làm mọi thứ nhẹ hơn.",
+      "transliteration": "Cam on ban, lam moi thu nhe hon.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-26T15:01:10.135495"
     }
   ],
-  "last_updated": "2026-12-26T06:21:38.739842"
+  "last_updated": "2026-12-26T15:01:10.135497"
 }
