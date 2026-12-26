@@ -29175,7 +29175,28 @@
       "transliteration": "Cam on ban, lam moi thu nhe hon.",
       "category": "Gratitude",
       "generated_at": "2026-12-26T15:01:10.135495"
+    },
+    {
+      "english": "A colorful butterfly rests on my hand.",
+      "vietnamese": "Bướm đậu lên tay tôi.",
+      "transliteration": "Bướm đậu lên tay tôi",
+      "category": "Animals",
+      "generated_at": "2026-12-26T20:16:02.540391"
+    },
+    {
+      "english": "A duck waddles along the river.",
+      "vietnamese": "Con vịt đi lạch bạch dọc sông.",
+      "transliteration": "Con vịt đi lạch bạch dọc sông",
+      "category": "Animals",
+      "generated_at": "2026-12-26T20:16:02.540404"
+    },
+    {
+      "english": "A rooster crows, right at dawn.",
+      "vietnamese": "Gà trống gáy đúng lúc tờ mờ.",
+      "transliteration": "Gà trống gáy đúng lúc tờ mờ",
+      "category": "Animals",
+      "generated_at": "2026-12-26T20:16:02.540406"
     }
   ],
-  "last_updated": "2026-12-26T15:01:10.135497"
+  "last_updated": "2026-12-26T20:16:02.540408"
 }
