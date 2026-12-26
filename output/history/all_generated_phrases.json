@@ -29133,7 +29133,28 @@
       "transliteration": "Việc gì cũng cần thời gian, tin đi.",
       "category": "Patience",
       "generated_at": "2026-12-25T21:25:30.605292"
+    },
+    {
+      "english": "Wash your hands, before eating.",
+      "vietnamese": "Rửa tay trước khi ăn nhé.",
+      "transliteration": "Rửa tay trước khi ăn nhé.",
+      "category": "Health",
+      "generated_at": "2026-12-26T06:21:38.739823"
+    },
+    {
+      "english": "Sit up straight, breathe easy.",
+      "vietnamese": "Ngồi thẳng lưng, thở nhẹ nhàng.",
+      "transliteration": "Ngồi thẳng lưng, thở nhẹ nhàng.",
+      "category": "Health",
+      "generated_at": "2026-12-26T06:21:38.739838"
+    },
+    {
+      "english": "Take a slow sip, relax.",
+      "vietnamese": "Uống chậm thôi, thư giãn nhé.",
+      "transliteration": "Uống chậm thôi, thư giãn nhé.",
+      "category": "Health",
+      "generated_at": "2026-12-26T06:21:38.739840"
     }
   ],
-  "last_updated": "2026-12-25T21:25:30.605294"
+  "last_updated": "2026-12-26T06:21:38.739842"
 }
