@@ -29217,7 +29217,28 @@
       "transliteration": "Lỡ đứng hình thì làm chút xíu.",
       "category": "Courage",
       "generated_at": "2026-12-27T06:10:23.549076"
+    },
+    {
+      "english": "Hi, let’s start with Vietnamese today.",
+      "vietnamese": "Chào nhé, mình bắt đầu học tiếng Việt hôm nay.",
+      "transliteration": "Chào nhá, mình bắt đầu học tiếng Việt hôm nay.",
+      "category": "Greetings",
+      "generated_at": "2026-12-27T15:29:30.060635"
+    },
+    {
+      "english": "Great to see you again, let’s go.",
+      "vietnamese": "Vui quá, gặp lại bạn rồi, mình bắt đầu thôi.",
+      "transliteration": "Vui quá, gặp lại bạn rồi, mình bắt đầu thôi.",
+      "category": "Greetings",
+      "generated_at": "2026-12-27T15:29:30.060653"
+    },
+    {
+      "english": "Hello! Are you ready to practice?",
+      "vietnamese": "Xin chào! Bạn sẵn sàng luyện tập chưa?",
+      "transliteration": "Xin chào! Bạn sẵn sàng luyện tập chưa?",
+      "category": "Greetings",
+      "generated_at": "2026-12-27T15:29:30.060654"
     }
   ],
-  "last_updated": "2026-12-27T06:10:23.549078"
+  "last_updated": "2026-12-27T15:29:30.060657"
 }
