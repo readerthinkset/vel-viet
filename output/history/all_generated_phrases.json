@@ -29238,7 +29238,28 @@
       "transliteration": "Xin chào! Bạn sẵn sàng luyện tập chưa?",
       "category": "Greetings",
       "generated_at": "2026-12-27T15:29:30.060654"
+    },
+    {
+      "english": "You’re doing better than you think.",
+      "vietnamese": "Bạn làm tốt hơn bạn nghĩ rồi.",
+      "transliteration": "Bạn làm tốt hơn bạn nghĩ rồi",
+      "category": "Confidence",
+      "generated_at": "2026-12-27T20:50:19.880109"
+    },
+    {
+      "english": "Say it again, take your time.",
+      "vietnamese": "Nói lại lần nữa, từ từ thôi.",
+      "transliteration": "Nói lại lần nữa, từ từ thôi",
+      "category": "Confidence",
+      "generated_at": "2026-12-27T20:50:19.880125"
+    },
+    {
+      "english": "Relax your jaw, then speak.",
+      "vietnamese": "Thả lỏng hàm, rồi nói nhé.",
+      "transliteration": "Thả lỏng hàm, rồi nói nhé",
+      "category": "Confidence",
+      "generated_at": "2026-12-27T20:50:19.880126"
     }
   ],
-  "last_updated": "2026-12-27T15:29:30.060657"
+  "last_updated": "2026-12-27T20:50:19.880127"
 }
