@@ -29280,7 +29280,28 @@
       "transliteration": "Mình đang ở đây, đừng quay lại quá khứ",
       "category": "Mindfulness",
       "generated_at": "2026-12-28T07:06:30.518913"
+    },
+    {
+      "english": "Today, try one new sentence.",
+      "vietnamese": "Hôm nay, thử một câu mới.",
+      "transliteration": "Hom nay, thu mot cau moi",
+      "category": "Motivation",
+      "generated_at": "2026-12-28T19:16:45.402136"
+    },
+    {
+      "english": "Don’t be shy, just speak.",
+      "vietnamese": "Đừng ngại, cứ nói thôi.",
+      "transliteration": "Dung ngai, cu noi thoi",
+      "category": "Motivation",
+      "generated_at": "2026-12-28T19:16:45.402149"
+    },
+    {
+      "english": "Slow down, you’re still improving.",
+      "vietnamese": "Chậm lại một chút, vẫn tiến bộ mà.",
+      "transliteration": "Cham lai mot chut, van tien bo ma",
+      "category": "Motivation",
+      "generated_at": "2026-12-28T19:16:45.402152"
     }
   ],
-  "last_updated": "2026-12-28T07:06:30.518916"
+  "last_updated": "2026-12-28T19:16:45.402154"
 }
