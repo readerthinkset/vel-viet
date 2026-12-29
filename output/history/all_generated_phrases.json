@@ -29343,7 +29343,28 @@
       "transliteration": "Choi nhanh thoi, nhung dung mat binh tinh.",
       "category": "Sports",
       "generated_at": "2026-12-29T07:30:43.484278"
+    },
+    {
+      "english": "Turn it on, then try again.",
+      "vietnamese": "Bật lên rồi thử lại nhé.",
+      "transliteration": "Bat len roi thu lai nhe.",
+      "category": "Technology",
+      "generated_at": "2026-12-29T16:40:12.330743"
+    },
+    {
+      "english": "Please connect to the correct network.",
+      "vietnamese": "Làm ơn kết nối đúng mạng giúp mình.",
+      "transliteration": "Lam on ket noi dung mang giup minh.",
+      "category": "Technology",
+      "generated_at": "2026-12-29T16:40:12.330756"
+    },
+    {
+      "english": "I need to reset my router.",
+      "vietnamese": "Mình cần reset lại cái modem.",
+      "transliteration": "Mình can reset lai cai modem.",
+      "category": "Technology",
+      "generated_at": "2026-12-29T16:40:12.330758"
     }
   ],
-  "last_updated": "2026-12-29T07:30:43.484280"
+  "last_updated": "2026-12-29T16:40:12.330761"
 }
