@@ -29385,7 +29385,28 @@
       "transliteration": "Em dang tu tin dan, cu thu thoi.",
       "category": "Strength",
       "generated_at": "2026-12-29T22:18:05.656100"
+    },
+    {
+      "english": "I feel safe when you’re near.",
+      "vietnamese": "Anh cảm thấy an toàn khi em ở gần.",
+      "transliteration": "Anh cam thấy an toàn khi em ở gần.",
+      "category": "Relationships",
+      "generated_at": "2026-12-30T06:57:12.028388"
+    },
+    {
+      "english": "Em nghe em, rồi em yên tâm.",
+      "vietnamese": "Em nói là anh hiểu ngay, yên tâm rồi.",
+      "transliteration": "Em nói là anh hiểu ngay, yên tâm rồi.",
+      "category": "Relationships",
+      "generated_at": "2026-12-30T06:57:12.028402"
+    },
+    {
+      "english": "Whenever you text, I smile.",
+      "vietnamese": "Mỗi lần em nhắn tin là anh cười.",
+      "transliteration": "Mỗi lần em nhắn tin là anh cười.",
+      "category": "Relationships",
+      "generated_at": "2026-12-30T06:57:12.028404"
     }
   ],
-  "last_updated": "2026-12-29T22:18:05.656102"
+  "last_updated": "2026-12-30T06:57:12.028406"
 }
