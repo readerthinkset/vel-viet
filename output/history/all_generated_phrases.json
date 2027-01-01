@@ -29532,7 +29532,28 @@
       "transliteration": "Chụp ba tấm, rồi mình gửi liền.",
       "category": "Numbers",
       "generated_at": "2027-01-01T07:23:36.481907"
+    },
+    {
+      "english": "Slow down, then say it again.",
+      "vietnamese": "Nói chậm lại, rồi nói lại.",
+      "transliteration": "Nói chậm lại, rồi nói lại",
+      "category": "Growth",
+      "generated_at": "2027-01-01T16:50:44.245380"
+    },
+    {
+      "english": "Try it, even if it’s messy.",
+      "vietnamese": "Cứ thử đi, sai cũng được.",
+      "transliteration": "Cứ thử đi, sai cũng được",
+      "category": "Growth",
+      "generated_at": "2027-01-01T16:50:44.245394"
+    },
+    {
+      "english": "Say it like you talk every day.",
+      "vietnamese": "Nói như kiểu nói hằng ngày.",
+      "transliteration": "Nói như kiểu nói hằng ngày",
+      "category": "Growth",
+      "generated_at": "2027-01-01T16:50:44.245397"
     }
   ],
-  "last_updated": "2027-01-01T07:23:36.481909"
+  "last_updated": "2027-01-01T16:50:44.245399"
 }
