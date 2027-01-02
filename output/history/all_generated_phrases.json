@@ -29595,7 +29595,28 @@
       "transliteration": "Chúc bạn vui vẻ bên người thân nhé.",
       "category": "Holidays",
       "generated_at": "2027-01-02T06:53:18.064923"
+    },
+    {
+      "english": "Let’s start with a simple greeting.",
+      "vietnamese": "Mình bắt đầu với câu chào đơn giản nhé.",
+      "transliteration": "Minh bat dau voi cau chao don gian nhe",
+      "category": "Education",
+      "generated_at": "2027-01-02T15:34:24.347677"
+    },
+    {
+      "english": "Say it after me, please.",
+      "vietnamese": "Bạn nhắc lại theo mình nhé.",
+      "transliteration": "Ban nhac lai theo minh nhe",
+      "category": "Education",
+      "generated_at": "2027-01-02T15:34:24.347694"
+    },
+    {
+      "english": "Great, now try it again.",
+      "vietnamese": "Tốt rồi, giờ làm lại tiếp đi.",
+      "transliteration": "Tot roi, gio lam lai tiep di",
+      "category": "Education",
+      "generated_at": "2027-01-02T15:34:24.347696"
     }
   ],
-  "last_updated": "2027-01-02T06:53:18.064925"
+  "last_updated": "2027-01-02T15:34:24.347699"
 }
